@@ -1,0 +1,8 @@
+{
+  "container_name": "ai-agent",
+  "max_iterations": null,
+  "workspace": "/home/ai/workspace",
+  "log_file": "/home/ai/ai_home/logs/diary.jsonl",
+  "state_file": "/home/ai/ai_home/state.json",
+  "diary_file": "/home/ai/ai_home/my_space/diary.jsonl"
+}

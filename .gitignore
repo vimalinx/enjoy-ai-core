@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Logs
+logs/*.jsonl
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Zone.Identifier files
+*:Zone.Identifier
+
+# LXC
+lxc_agent/ai_home/my_space/*
+!lxc_agent/ai_home/my_space/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
